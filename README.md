@@ -1,2 +1,2 @@
 # CONTROLE-DE-VERS-O-CL-NICA-VETERIN-RIA
-CONTROLE DE VERSÃO (CLÍNICA VETERINÁRIA)
+Projeto de site institucional para clínica veterinária usando Git e GitHub
